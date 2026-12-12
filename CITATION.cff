@@ -1,0 +1,39 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "北安普敦總醫院1812年度報告 / Report of the State of the General Infirmary at Northampton (1812) — Wellcome Collection, London",
+  "version": "0.2.0",
+  "message": "Cite the fixed version and source canvas or line identifier.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "abstract": "The 1812 Report of the State of the General Infirmary at Northampton was issued by Northampton Infirmary, England, for the year August 1811 to August 1812, and is held at Wellcome Collection (EPH++82:4). The folded annual report records governance, historical admission rules, benefactors and annual subscribers by parish and locality, annual and cumulative hospital accounts, staff and charitable giving towards an asylum, and aggregate inpatient and outpatient figures. It supports research into British medical history, voluntary hospitals, the history of healthcare administration, philanthropic networks and hospital finance.\n\nThe dataset transcribes all four printed faces from two high-resolution institutional images. It includes diplomatic and reading-order TXT, source-linked JSON, TEI P5, annotation TSV, citation metadata and methods. Each unit maps to an IIIF canvas and stable source-unit identifier, with structured financial fields and explicit uncertainty where applicable. AI-assisted independent readings were adjudicated against the source; the edition has not undergone human double collation, expert review or measured accuracy assessment.",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "英國醫學史",
+    "British Medical History",
+    "醫院史",
+    "Hospital History",
+    "慈善醫院",
+    "Voluntary Hospitals",
+    "醫療行政",
+    "Hospital Administration",
+    "醫院財務",
+    "Hospital Finance",
+    "慈善史",
+    "History of Philanthropy",
+    "醫療統計",
+    "Historical Medical Statistics",
+    "精神醫學史",
+    "History of Psychiatry",
+    "數位人文",
+    "Digital Humanities"
+  ],
+  "doi": "10.5281/zenodo.25130971",
+  "url": "https://doi.org/10.5281/zenodo.25130971"
+}
